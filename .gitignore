@@ -1,14 +1,32 @@
+# Python
 .venv/
 __pycache__/
 *.py[cod]
 *$py.class
 .pytest_cache/
 dist/
-build/
 *.egg-info/
-data/dataset/
-data/outputs/
-data/samples/
 .DS_Store
 *.swp
 *.swo
+
+# Build C++
+build/
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.exp
+*.lib
+.vs/
+CMakeUserPresets.json
+
+# Generated data (renders, exports, samples, datasets)
+data/dataset/
+data/outputs/
+data/samples/
+
+# Downloaded dependencies (not versioned)
+models/*.onnx
+third_party/onnxruntime-win-x64-1.32.0/
+third_party/*.zip
